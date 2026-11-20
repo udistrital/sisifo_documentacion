@@ -1,9 +1,9 @@
 # Estado de Despliegues, CI, PRs y Alertas de Seguridad
-> *Estado generado automáticamente:* `2026-11-14 13:04:10 UTC`
+> *Estado generado automáticamente:* `2026-11-20 04:27:21 UTC`
 
 ---
 ## [auditoria_plan_mejoramiento_root_mf](https://github.com/udistrital/auditoria_plan_mejoramiento_root_mf)
-- **Alertas de Seguridad (Dependabot):** ⚠️ **2 total** (Crit: 0, High: 1, Med: 0, Low: 1)
+- **Alertas de Seguridad (Dependabot):** ⚠️ **1 total** (Crit: 0, High: 1, Med: 0, Low: 0)
 - **Estado de Pull Requests:** ✅ Sin PRs pendientes
 
 ### Estado CI
@@ -29,8 +29,8 @@
 ---
 
 ## [usuario_rol_mf](https://github.com/udistrital/usuario_rol_mf)
-- **Alertas de Seguridad (Dependabot):** ⚠️ **8 total** (Crit: 0, High: 0, Med: 6, Low: 2)
-- **Estado de Pull Requests:** ✅ Sin PRs pendientes
+- **Alertas de Seguridad (Dependabot):** ⚠️ **7 total** (Crit: 0, High: 0, Med: 6, Low: 1)
+- **Estado de Pull Requests:** ⚠️ **1 PR(s) pendiente(s)** (1 en `develop`)
 
 ### Estado CI
 
@@ -40,8 +40,9 @@
 
 ### Pull Requests Pendientes por Resolver (Abiertos)
 
-✅ *Sin PRs pendientes por resolver en este repositorio.*
-
+| PR | Rama Origen | Rama Destino | Creado (UTC) | Autor |
+|---|---|---|---|---|
+| [#96 - feat: Se extiende el mf de usuario_rol para que soporte diferentes sistemas](https://github.com/udistrital/usuario_rol_mf/pull/96) | `feature/roles_por_sistema` | `develop` | 2026-11-16 17:32:24 UTC | @jupmorenor |
 
 
 ### Último Despliegue por Rama
@@ -60,9 +61,9 @@
 
 ### Estado CI
 
-| Develop | Release/1.0.2 | Release/1.0.1 | Master / Main |
+| Develop | Release/1.0.3 | Release/1.0.2 | Master / Main |
 | -- | -- | -- | -- |
-| [![Build Status](https://hubci.portaloas.udistrital.edu.co/api/badges/udistrital/usuario_rol_crud/status.svg?ref=refs/heads/develop)](https://hubci.portaloas.udistrital.edu.co/udistrital/usuario_rol_crud/) | [![Build Status](https://hubci.portaloas.udistrital.edu.co/api/badges/udistrital/usuario_rol_crud/status.svg?ref=refs/heads/release/1.0.2)](https://hubci.portaloas.udistrital.edu.co/udistrital/usuario_rol_crud/) | [![Build Status](https://hubci.portaloas.udistrital.edu.co/api/badges/udistrital/usuario_rol_crud/status.svg?ref=refs/heads/release/1.0.1)](https://hubci.portaloas.udistrital.edu.co/udistrital/usuario_rol_crud/) | [![Build Status](https://hubci.portaloas.udistrital.edu.co/api/badges/udistrital/usuario_rol_crud/status.svg?ref=refs/heads/master)](https://hubci.portaloas.udistrital.edu.co/udistrital/usuario_rol_crud/) |
+| [![Build Status](https://hubci.portaloas.udistrital.edu.co/api/badges/udistrital/usuario_rol_crud/status.svg?ref=refs/heads/develop)](https://hubci.portaloas.udistrital.edu.co/udistrital/usuario_rol_crud/) | [![Build Status](https://hubci.portaloas.udistrital.edu.co/api/badges/udistrital/usuario_rol_crud/status.svg?ref=refs/heads/release/1.0.3)](https://hubci.portaloas.udistrital.edu.co/udistrital/usuario_rol_crud/) | [![Build Status](https://hubci.portaloas.udistrital.edu.co/api/badges/udistrital/usuario_rol_crud/status.svg?ref=refs/heads/release/1.0.2)](https://hubci.portaloas.udistrital.edu.co/udistrital/usuario_rol_crud/) | [![Build Status](https://hubci.portaloas.udistrital.edu.co/api/badges/udistrital/usuario_rol_crud/status.svg?ref=refs/heads/master)](https://hubci.portaloas.udistrital.edu.co/udistrital/usuario_rol_crud/) |
 
 ### Pull Requests Pendientes por Resolver (Abiertos)
 
@@ -74,14 +75,14 @@
 
 | Rama Destino | Fecha Merge (UTC) | Último PR Resuelto | Autor |
 |---|---|---|---|
-| `develop` | 2026-10-28 23:01:31 UTC | [#47 - devops: Go 1.27.3 + distroless:nonroot y parche de dependencias vulnerables](https://github.com/udistrital/usuario_rol_crud/pull/47) | @CristianCGutierrezG |
-| `master` | 2026-11-03 21:56:03 UTC | [#48 - devops: Release/1.0.2 ajuste dependencias](https://github.com/udistrital/usuario_rol_crud/pull/48) | @edwargl7 |
+| `develop` | 2026-11-19 00:42:46 UTC | [#49 - fix: Se corrige nombre de esquema en consulta sql textual.](https://github.com/udistrital/usuario_rol_crud/pull/49) | @jupmorenor |
+| `master` | 2026-10-06 14:33:44 UTC | [#46 - feat: Release/1.0.1 actualización de dependencias](https://github.com/udistrital/usuario_rol_crud/pull/46) | @edwargl7 |
 
 ---
 
 ## [plan_anual_auditoria_mf](https://github.com/udistrital/plan_anual_auditoria_mf)
-- **Alertas de Seguridad (Dependabot):** ⚠️ **29 total** (Crit: 2, High: 8, Med: 13, Low: 6)
-- **Estado de Pull Requests:** ✅ Sin PRs pendientes
+- **Alertas de Seguridad (Dependabot):** ⚠️ **28 total** (Crit: 2, High: 8, Med: 13, Low: 5)
+- **Estado de Pull Requests:** ⚠️ **1 PR(s) pendiente(s)** (1 en `develop`)
 
 ### Estado CI
 
@@ -91,8 +92,9 @@
 
 ### Pull Requests Pendientes por Resolver (Abiertos)
 
-✅ *Sin PRs pendientes por resolver en este repositorio.*
-
+| PR | Rama Origen | Rama Destino | Creado (UTC) | Autor |
+|---|---|---|---|---|
+| [#535 - feat: submódulo de auditorías externas con registro en una sola pantalla](https://github.com/udistrital/plan_anual_auditoria_mf/pull/535) | `feature/953-auditorias-externas` | `develop` | 2026-11-20 02:02:37 UTC | @JorgeLo1 |
 
 
 ### Último Despliegue por Rama
@@ -106,34 +108,35 @@
 ---
 
 ## [plan_anual_auditoria_mid](https://github.com/udistrital/plan_anual_auditoria_mid)
-- **Alertas de Seguridad (Dependabot):** ⚠️ **2 total** (Crit: 0, High: 0, Med: 1, Low: 1)
-- **Estado de Pull Requests:** ✅ Sin PRs pendientes
+- **Alertas de Seguridad (Dependabot):** ⚠️ **1 total** (Crit: 0, High: 0, Med: 1, Low: 0)
+- **Estado de Pull Requests:** ⚠️ **1 PR(s) pendiente(s)** (1 en `develop`)
 
 ### Estado CI
 
-| Develop | Release/6.5.0 | Release/6.2.0 | Master / Main |
-| -- | -- | -- | -- |
-| [![Build Status](https://hubci.portaloas.udistrital.edu.co/api/badges/udistrital/plan_anual_auditoria_mid/status.svg?ref=refs/heads/develop)](https://hubci.portaloas.udistrital.edu.co/udistrital/plan_anual_auditoria_mid/) | [![Build Status](https://hubci.portaloas.udistrital.edu.co/api/badges/udistrital/plan_anual_auditoria_mid/status.svg?ref=refs/heads/release/6.5.0)](https://hubci.portaloas.udistrital.edu.co/udistrital/plan_anual_auditoria_mid/) | [![Build Status](https://hubci.portaloas.udistrital.edu.co/api/badges/udistrital/plan_anual_auditoria_mid/status.svg?ref=refs/heads/release/6.2.0)](https://hubci.portaloas.udistrital.edu.co/udistrital/plan_anual_auditoria_mid/) | [![Build Status](https://hubci.portaloas.udistrital.edu.co/api/badges/udistrital/plan_anual_auditoria_mid/status.svg?ref=refs/heads/master)](https://hubci.portaloas.udistrital.edu.co/udistrital/plan_anual_auditoria_mid/) |
+| Develop | Release/6.6.1 | Release/6.6.0 | Release/6.5.0 | Release/6.2.0 | Master / Main |
+| -- | -- | -- | -- | -- | -- |
+| [![Build Status](https://hubci.portaloas.udistrital.edu.co/api/badges/udistrital/plan_anual_auditoria_mid/status.svg?ref=refs/heads/develop)](https://hubci.portaloas.udistrital.edu.co/udistrital/plan_anual_auditoria_mid/) | [![Build Status](https://hubci.portaloas.udistrital.edu.co/api/badges/udistrital/plan_anual_auditoria_mid/status.svg?ref=refs/heads/release/6.6.1)](https://hubci.portaloas.udistrital.edu.co/udistrital/plan_anual_auditoria_mid/) | [![Build Status](https://hubci.portaloas.udistrital.edu.co/api/badges/udistrital/plan_anual_auditoria_mid/status.svg?ref=refs/heads/release/6.6.0)](https://hubci.portaloas.udistrital.edu.co/udistrital/plan_anual_auditoria_mid/) | [![Build Status](https://hubci.portaloas.udistrital.edu.co/api/badges/udistrital/plan_anual_auditoria_mid/status.svg?ref=refs/heads/release/6.5.0)](https://hubci.portaloas.udistrital.edu.co/udistrital/plan_anual_auditoria_mid/) | [![Build Status](https://hubci.portaloas.udistrital.edu.co/api/badges/udistrital/plan_anual_auditoria_mid/status.svg?ref=refs/heads/release/6.2.0)](https://hubci.portaloas.udistrital.edu.co/udistrital/plan_anual_auditoria_mid/) | [![Build Status](https://hubci.portaloas.udistrital.edu.co/api/badges/udistrital/plan_anual_auditoria_mid/status.svg?ref=refs/heads/master)](https://hubci.portaloas.udistrital.edu.co/udistrital/plan_anual_auditoria_mid/) |
 
 ### Pull Requests Pendientes por Resolver (Abiertos)
 
-✅ *Sin PRs pendientes por resolver en este repositorio.*
-
+| PR | Rama Origen | Rama Destino | Creado (UTC) | Autor |
+|---|---|---|---|---|
+| [#269 - feat: registro y consulta de auditorías externas con compensación y plantilla de hallazgos](https://github.com/udistrital/plan_anual_auditoria_mid/pull/269) | `feature/953-auditorias-externas` | `develop` | 2026-11-20 02:01:34 UTC | @JorgeLo1 |
 
 
 ### Último Despliegue por Rama
 
 | Rama Destino | Fecha Merge (UTC) | Último PR Resuelto | Autor |
 |---|---|---|---|
-| `develop` | 2026-11-12 16:15:00 UTC | [#264 - feat: foro de la acción de mejora con validación de participantes udistrital/sisifo_documentacion#948](https://github.com/udistrital/plan_anual_auditoria_mid/pull/264) | @JorgeLo1 |
+| `develop` | 2026-11-20 01:35:56 UTC | [#268 - refactor: foro con ruta plana /comentario-accion y accion_mejora_id udistrital/sisifo_documentacion#948](https://github.com/udistrital/plan_anual_auditoria_mid/pull/268) | @JorgeLo1 |
 | `release/6.5.0` | 2026-11-12 16:29:05 UTC | [#265 - feat: foro de la acción de mejora](https://github.com/udistrital/plan_anual_auditoria_mid/pull/265) | @edwargl7 |
 | `master` | 2026-11-07 05:07:45 UTC | [#260 - Release/6.3.0](https://github.com/udistrital/plan_anual_auditoria_mid/pull/260) | @Sgarcia8 |
 
 ---
 
 ## [plan_anual_auditoria_crud](https://github.com/udistrital/plan_anual_auditoria_crud)
-- **Alertas de Seguridad (Dependabot):** ⚠️ **6 total** (Crit: 0, High: 2, Med: 2, Low: 2)
-- **Estado de Pull Requests:** ✅ Sin PRs pendientes
+- **Alertas de Seguridad (Dependabot):** ⚠️ **5 total** (Crit: 0, High: 2, Med: 2, Low: 1)
+- **Estado de Pull Requests:** ⚠️ **1 PR(s) pendiente(s)** (1 en `develop`)
 
 ### Estado CI
 
@@ -143,8 +146,9 @@
 
 ### Pull Requests Pendientes por Resolver (Abiertos)
 
-✅ *Sin PRs pendientes por resolver en este repositorio.*
-
+| PR | Rama Origen | Rama Destino | Creado (UTC) | Autor |
+|---|---|---|---|---|
+| [#184 - feat: recursos de auditoría externa, estado y hallazgos con carga por lote](https://github.com/udistrital/plan_anual_auditoria_crud/pull/184) | `feature/953-auditorias-externas` | `develop` | 2026-11-20 02:00:40 UTC | @JorgeLo1 |
 
 
 ### Último Despliegue por Rama

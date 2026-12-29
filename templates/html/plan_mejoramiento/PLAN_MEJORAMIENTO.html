@@ -98,7 +98,7 @@
     .empty-row td { height: 14pt; }
     .firma-label {
       font-weight: bold; font-size: 6pt;
-      vertical-align: bottom; padding: 2px 3px; height: 46pt;
+      vertical-align: middle; padding: 2px 3px;
     }
   </style>
 </head>
@@ -198,14 +198,18 @@
     <tr style="height:18pt;">
       <td colspan="2" class="label bg-gray">Proceso Responsable:</td>
       <td colspan="7" class="value">{{ proceso_responsable }}</td>
-      <td class="fecha-label bg-gray" rowspan="2">Fecha<br>(DD/MM/AA):</td>
-      <td colspan="3" class="value" rowspan="2" style="text-align:center; vertical-align:middle;">{{ fecha }}</td>
+      <!-- #979: «Fecha» es el inicio del plan -->
+      <td class="fecha-label bg-gray">Fecha<br>(DD/MM/AA):</td>
+      <td colspan="3" class="value" style="text-align:center; vertical-align:middle;">{{ fecha }}</td>
     </tr>
     <tr style="height:18pt;">
       <td colspan="2" class="label bg-gray">Líder del Proceso:</td>
       <td colspan="3" class="value">{{ lider_proceso }}</td>
       <td class="label bg-gray">Gestor del Proceso:</td>
       <td colspan="3" class="value">{{ gestor_proceso }}</td>
+      <!-- #979: fin del plan; ninguna acción termina después -->
+      <td class="fecha-label bg-gray">Fecha fin<br>(DD/MM/AA):</td>
+      <td colspan="3" class="value" style="text-align:center; vertical-align:middle;">{{ fecha_fin }}</td>
     </tr>
   </table>
 
@@ -383,7 +387,9 @@
     <col style="width:5.70%">
   </colgroup>
     <tr>
-      <td colspan="13" class="firma-label">Firma del Líder o Gestor del Proceso:</td>
+      <!-- #979: firman electrónicamente los jefes de las dependencias auditadas con acciones; el servicio
+           de firma estampa cada sello debajo de este contenido, así que aquí no queda un recuadro vacío -->
+      <td colspan="13" class="firma-label">Firmas de los jefes de las dependencias responsables: a continuación, en el orden en que firmaron.</td>
     </tr>
   </table>
 
